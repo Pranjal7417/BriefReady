@@ -1,0 +1,119 @@
+{
+  "id": "QNR-1",
+  "title": "Client Clarification Questionnaire",
+  "questions": [
+    {
+      "id": "Q-1",
+      "question": "Which primary billing cadence should MVP support?",
+      "reason": "Clarifies conflicting billing expectations before scoping invoice generation.",
+      "priority": "HIGH",
+      "dimension": "scope",
+      "inputType": "SINGLE_CHOICE",
+      "options": [
+        {
+          "id": "OPT-MONTHLY",
+          "label": "Monthly invoicing",
+          "description": "Recurring invoice batch issued on the 1st of each month."
+        },
+        {
+          "id": "OPT-MILESTONE",
+          "label": "Milestone-based invoicing",
+          "description": "Invoices triggered upon client deliverable sign-off."
+        }
+      ],
+      "relatedRequirementIds": [
+        "REQ-2",
+        "CON-1"
+      ],
+      "allowCustomAnswer": true,
+      "allowNotSure": true,
+      "allowSkip": false,
+      "placeholder": "Or specify another billing schedule...",
+      "unit": null
+    },
+    {
+      "id": "Q-2",
+      "question": "Which export formats must be included in Phase 1?",
+      "reason": "Original request mentioned reports without listing concrete file formats.",
+      "priority": "HIGH",
+      "dimension": "deliverables",
+      "inputType": "MULTIPLE_CHOICE",
+      "options": [
+        {
+          "id": "OPT-PDF",
+          "label": "PDF",
+          "description": "Formatted client-ready document download."
+        },
+        {
+          "id": "OPT-CSV",
+          "label": "CSV",
+          "description": "Spreadsheet-compatible raw export."
+        },
+        {
+          "id": "OPT-XLSX",
+          "label": "Excel (XLSX)",
+          "description": "Styled multi-tab workbook."
+        }
+      ],
+      "relatedRequirementIds": [
+        "REQ-1"
+      ],
+      "allowCustomAnswer": true,
+      "allowNotSure": true,
+      "allowSkip": true,
+      "placeholder": "Add any other required format...",
+      "unit": null
+    },
+    {
+      "id": "Q-3",
+      "question": "What visual guidelines or brand assets should guide styling?",
+      "reason": "Client requested a modern look without defining palette or typography.",
+      "priority": "MEDIUM",
+      "dimension": "design",
+      "inputType": "TEXT",
+      "options": [],
+      "relatedRequirementIds": [
+        "REQ-1-MOD"
+      ],
+      "allowCustomAnswer": false,
+      "allowNotSure": true,
+      "allowSkip": true,
+      "placeholder": "Share brand URL, Figma link, or style preferences",
+      "unit": null
+    },
+    {
+      "id": "Q-4",
+      "question": "How many active client accounts do you expect at launch?",
+      "reason": "Helps size hosting and rate-limit constraints appropriately.",
+      "priority": "LOW",
+      "dimension": "constraints",
+      "inputType": "NUMBER",
+      "options": [],
+      "relatedRequirementIds": [
+        "REQ-4"
+      ],
+      "allowCustomAnswer": true,
+      "allowNotSure": true,
+      "allowSkip": true,
+      "placeholder": "Enter approximate account count",
+      "unit": "accounts"
+    },
+    {
+      "id": "Q-5",
+      "question": "What exact target launch date should the 15-day build finish by?",
+      "reason": "15-day duration was confirmed, but kickoff and launch dates remain open.",
+      "priority": "HIGH",
+      "dimension": "timeline",
+      "inputType": "DATE",
+      "options": [],
+      "relatedRequirementIds": [
+        "REQ-3"
+      ],
+      "allowCustomAnswer": true,
+      "allowNotSure": true,
+      "allowSkip": false,
+      "placeholder": "YYYY-MM-DD",
+      "unit": null
+    }
+  ]
+}

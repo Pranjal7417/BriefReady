@@ -1,0 +1,18 @@
+{
+  "experienceLevel": "INTERMEDIATE",
+  "preferredLanguages": [
+    "Java",
+    "TypeScript"
+  ],
+  "budgetTier": "MODERATE",
+  "maxBudgetUsd": 250.0,
+  "projectComplexity": "MODERATE",
+  "developmentTimeline": {
+    "durationDays": 15,
+    "summary": "15-day MVP sprint",
+    "fixedDeadline": true
+  },
+  "preferredAiTool": "CURSOR",
+  "customAiToolName": null,
+  "additionalNotes": "Prefer stateless backend endpoints and modular React components."
+}

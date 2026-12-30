@@ -1,0 +1,33 @@
+package com.briefready.api.error;
+
+import com.fasterxml.jackson.annotation.JsonInclude;
+
+import java.time.Instant;
+import java.util.Map;
+
+/**
+ * Standardized error payload returned by {@link GlobalExceptionHandler}.
+ */
+@JsonInclude(JsonInclude.Include.NON_EMPTY)
+public record ApiErrorResponse(
+        Instant timestamp,
+        int status,
+        String error,
+        String message,
+        String path,
+        Map<String, String> validationErrors
+) {
+    public static ApiErrorResponse of(int status, String error, String message, String path) {
+        return new ApiErrorResponse(Instant.now(), status, error, message, path, Map.of());
+    }
+
+    public static ApiErrorResponse withValidationErrors(
+            int status,
+            String error,
+            String message,
+            String path,
+            Map<String, String> validationErrors
+    ) {
+        return new ApiErrorResponse(Instant.now(), status, error, message, path, validationErrors);
+    }
+}

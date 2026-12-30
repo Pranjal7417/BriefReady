@@ -1,0 +1,65 @@
+{
+  "questionnaireId": "QNR-1",
+  "answers": [
+    {
+      "questionId": "Q-1",
+      "inputType": "SINGLE_CHOICE",
+      "status": "ANSWERED",
+      "selectedOptionIds": [
+        "OPT-MONTHLY"
+      ],
+      "textValue": null,
+      "numberValue": null,
+      "dateValue": null,
+      "customAnswer": null,
+      "note": "Finance confirmed monthly billing only for MVP."
+    },
+    {
+      "questionId": "Q-2",
+      "inputType": "MULTIPLE_CHOICE",
+      "status": "ANSWERED",
+      "selectedOptionIds": [
+        "OPT-PDF",
+        "OPT-CSV"
+      ],
+      "textValue": null,
+      "numberValue": null,
+      "dateValue": null,
+      "customAnswer": "Signed JSON webhook summary",
+      "note": null
+    },
+    {
+      "questionId": "Q-3",
+      "inputType": "TEXT",
+      "status": "NOT_SURE",
+      "selectedOptionIds": [],
+      "textValue": null,
+      "numberValue": null,
+      "dateValue": null,
+      "customAnswer": null,
+      "note": "Marketing will share the brand kit next week."
+    },
+    {
+      "questionId": "Q-4",
+      "inputType": "NUMBER",
+      "status": "SKIPPED",
+      "selectedOptionIds": [],
+      "textValue": null,
+      "numberValue": null,
+      "dateValue": null,
+      "customAnswer": null,
+      "note": "Deferring capacity sizing until Phase 2 discovery."
+    },
+    {
+      "questionId": "Q-5",
+      "inputType": "DATE",
+      "status": "ANSWERED",
+      "selectedOptionIds": [],
+      "textValue": null,
+      "numberValue": null,
+      "dateValue": "2027-01-20",
+      "customAnswer": null,
+      "note": "Target external beta kickoff date."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{
+  "originalRequest": "We need a client portal MVP built in 4 weeks with role-based login (Admin and Client), a dashboard to upload PDF invoices, and automated email reminders. Let's keep it lightweight with no external integrations for now, though it should sync invoices to QuickBooks nightly. Budget is tight, so confirm exact scope before kickoff."
+}

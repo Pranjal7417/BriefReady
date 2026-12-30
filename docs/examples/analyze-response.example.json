@@ -1,0 +1,165 @@
+{
+  "originalRequest": "We need a client portal MVP built in 4 weeks with role-based login (Admin and Client), a dashboard to upload PDF invoices, and automated email reminders. Let's keep it lightweight with no external integrations for now, though it should sync invoices to QuickBooks nightly. Budget is tight, so confirm exact scope before kickoff.",
+  "confirmedRequirements": [
+    {
+      "id": "REQ-1",
+      "category": "Authentication & Roles",
+      "description": "Role-based login supporting Admin and Client roles.",
+      "classification": "CONFIRMED",
+      "evidence": "role-based login (Admin and Client)",
+      "explanation": "Both user roles and authentication requirement are explicitly stated."
+    },
+    {
+      "id": "REQ-2",
+      "category": "Core Functionality",
+      "description": "Dashboard allowing PDF invoice uploads.",
+      "classification": "CONFIRMED",
+      "evidence": "a dashboard to upload PDF invoices",
+      "explanation": "Document type (PDF invoices) and upload capability are explicitly specified."
+    },
+    {
+      "id": "REQ-3",
+      "category": "Timeline",
+      "description": "Target MVP delivery timeline of 4 weeks.",
+      "classification": "CONFIRMED",
+      "evidence": "client portal MVP built in 4 weeks",
+      "explanation": "Explicit delivery window of 4 weeks is provided."
+    }
+  ],
+  "unclearRequirements": [
+    {
+      "id": "REQ-4",
+      "category": "Notifications",
+      "description": "Automated email reminders behavior and triggers.",
+      "classification": "UNCLEAR",
+      "evidence": "automated email reminders",
+      "explanation": "Trigger events, schedule, recipients, and email provider are not specified."
+    },
+    {
+      "id": "REQ-5",
+      "category": "Integrations",
+      "description": "Nightly QuickBooks invoice synchronization versus no external integrations.",
+      "classification": "UNCLEAR",
+      "evidence": "no external integrations for now, though it should sync invoices to QuickBooks nightly",
+      "explanation": "Request contains conflicting statements on whether external integrations are in MVP scope."
+    }
+  ],
+  "missingDecisions": [
+    {
+      "id": "REQ-6",
+      "category": "Acceptance Criteria",
+      "description": "Definition of done, file size limits, and invoice validation rules.",
+      "classification": "MISSING",
+      "evidence": null,
+      "explanation": "No acceptance criteria or validation constraints are mentioned in the source request."
+    },
+    {
+      "id": "REQ-7",
+      "category": "Responsibilities",
+      "description": "Hosting ownership, email sender domain setup, and test data responsibility.",
+      "classification": "MISSING",
+      "evidence": null,
+      "explanation": "Client vs. delivery team responsibilities are not defined."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-1",
+      "quote": "role-based login (Admin and Client)",
+      "verified": true,
+      "startOffset": 51,
+      "endOffset": 86,
+      "relatedRequirementIds": ["REQ-1"]
+    },
+    {
+      "id": "EV-2",
+      "quote": "a dashboard to upload PDF invoices",
+      "verified": true,
+      "startOffset": 88,
+      "endOffset": 122,
+      "relatedRequirementIds": ["REQ-2"]
+    },
+    {
+      "id": "EV-3",
+      "quote": "no external integrations for now, though it should sync invoices to QuickBooks nightly",
+      "verified": true,
+      "startOffset": 182,
+      "endOffset": 266,
+      "relatedRequirementIds": ["REQ-5"]
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "DEL-1",
+      "description": "Role-based login module for Admin and Client users",
+      "source": "role-based login (Admin and Client)",
+      "confirmed": true,
+      "userAdded": false
+    },
+    {
+      "id": "DEL-2",
+      "description": "Invoice upload dashboard supporting PDF files",
+      "source": "a dashboard to upload PDF invoices",
+      "confirmed": true,
+      "userAdded": false
+    }
+  ],
+  "clarificationQuestions": [
+    {
+      "id": "Q-1",
+      "question": "Should QuickBooks nightly sync be deferred to post-MVP or included in the 4-week scope?",
+      "priority": "HIGH",
+      "reason": "Direct contradiction between 'no external integrations for now' and 'sync invoices to QuickBooks nightly' under a tight budget."
+    },
+    {
+      "id": "Q-2",
+      "question": "Which events and schedule should trigger automated email reminders?",
+      "priority": "MEDIUM",
+      "reason": "Reminder rules determine backend scheduling and notification logic."
+    },
+    {
+      "id": "Q-3",
+      "question": "What PDF file size limits and acceptance checks are required before sign-off?",
+      "priority": "LOW",
+      "reason": "Needed to finalize QA acceptance criteria before launch."
+    }
+  ],
+  "draftBrief": {
+    "title": "Client Portal MVP (Invoice Management)",
+    "overview": "Lightweight 4-week MVP client portal enabling Admin and Client role-based access, PDF invoice uploads, and automated email reminders.",
+    "inScope": [
+      "Admin and Client role-based authentication",
+      "Dashboard for uploading PDF invoices",
+      "Automated email reminders (pending trigger rules)"
+    ],
+    "outOfScope": [
+      "External integrations (pending QuickBooks clarification)"
+    ],
+    "timeline": "4 weeks target MVP delivery",
+    "constraints": [
+      "Tight budget; final scope confirmation required before kickoff"
+    ],
+    "acceptanceCriteria": [
+      "To be confirmed: PDF validation rules and reminder trigger behavior"
+    ]
+  },
+  "contradictions": [
+    {
+      "id": "CON-1",
+      "description": "External integration exclusion conflicts with nightly QuickBooks sync requirement.",
+      "conflictingStatements": [
+        "keep it lightweight with no external integrations for now",
+        "it should sync invoices to QuickBooks nightly"
+      ],
+      "impact": "High impact on 4-week timeline and budget feasibility."
+    }
+  ],
+  "readinessAssessment": {
+    "scope": "NEEDS_CLARIFICATION",
+    "deliverables": "READY",
+    "timeline": "READY",
+    "responsibilities": "MISSING",
+    "constraints": "NEEDS_CLARIFICATION",
+    "acceptanceCriteria": "MISSING"
+  }
+}
